@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tnt-craft:block/ender_tnt"
+    }
+  }
+}

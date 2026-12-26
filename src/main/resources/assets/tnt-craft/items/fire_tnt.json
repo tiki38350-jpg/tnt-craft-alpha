@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tnt-craft:block/fire_tnt"
+  }
+}

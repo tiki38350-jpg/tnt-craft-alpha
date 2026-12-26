@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "tnt-craft",
+  "version": "${version}",
+  "name": "TNT Craft",
+  "description": "Neue TNT-Sorten: x10, x100, Nuke, Creeper, Ender, Eis, Feuer und X-TNT.",
+  "authors": [
+    "TNT Craft"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/tnt-craft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "tnt.craft.TNTCraft"
+    ],
+    "client": [
+      "tnt.craft.client.TNTCraftClient"
+    ]
+  },
+  "mixins": [
+    "tnt-craft.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

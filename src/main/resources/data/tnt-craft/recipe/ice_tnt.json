@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " A ",
+    "ATA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:packed_ice",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "tnt-craft:ice_tnt",
+    "count": 1
+  }
+}

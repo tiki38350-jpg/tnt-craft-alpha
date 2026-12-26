@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " A ",
+    "ATA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:ender_pearl",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "tnt-craft:ender_tnt",
+    "count": 1
+  }
+}

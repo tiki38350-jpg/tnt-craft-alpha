@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "tnt-craft:block/tnt_x100_side",
+    "north": "tnt-craft:block/tnt_x100_front",
+    "south": "tnt-craft:block/tnt_x100_front",
+    "east": "tnt-craft:block/tnt_x100_side",
+    "west": "tnt-craft:block/tnt_x100_side",
+    "up": "tnt-craft:block/tnt_x100_top",
+    "down": "tnt-craft:block/tnt_x100_bottom"
+  }
+}

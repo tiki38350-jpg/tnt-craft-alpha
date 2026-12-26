@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " A ",
+    "ATA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:redstone",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "tnt-craft:x_tnt",
+    "count": 1
+  }
+}

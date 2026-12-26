@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " A ",
+    "ATA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:lime_dye",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "tnt-craft:creeper_tnt",
+    "count": 1
+  }
+}

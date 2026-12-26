@@ -1,0 +1,11 @@
+{
+  "itemGroup.tnt-craft": "TNT Craft",
+  "block.tnt-craft.tnt_x10": "TNT x10",
+  "block.tnt-craft.tnt_x100": "TNT x100",
+  "block.tnt-craft.creeper_tnt": "Creeper TNT",
+  "block.tnt-craft.ender_tnt": "Ender TNT",
+  "block.tnt-craft.nuke_tnt": "Nuke TNT",
+  "block.tnt-craft.ice_tnt": "Ice TNT",
+  "block.tnt-craft.fire_tnt": "Fire TNT",
+  "block.tnt-craft.x_tnt": "X TNT"
+}
